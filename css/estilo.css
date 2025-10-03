@@ -1,0 +1,169 @@
+/* styles.css */
+
+/* Reset básico */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+/* Fondo con la imagen proporcionada.
+   Coloca 'mundo.jpg' en la misma carpeta que inicio.html o ajusta la ruta. */
+body {
+  background: url('../imagenes/mundo.jpg') center center / cover no-repeat fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* Capa de sombreado para mejor lectura */
+.page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.6));
+  z-index: 0;
+}
+
+/* Contenido centrado con z-index para estar sobre la superposición */
+.page { position: relative; z-index: 1; width: 100%; padding: 2rem; }
+
+/* Cabecera con título grande y colorido */
+.hero-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.hero-header h1 {
+  font-family: "Pacifico", cursive;
+  font-size: clamp(1.8rem, 4.5vw, 3.2rem);
+  letter-spacing: 0.5px;
+  margin-bottom: 0.2rem;
+
+
+}
+.hero-header .subtitle {
+
+  font-weight: 300;
+  margin-top: 0.25rem;
+}
+
+/* Contenedor del login (centrado y responsivo) */
+.login-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Tarjeta del formulario */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  border-radius: 14px;
+  padding: 1.6rem;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6), 0 2px 6px rgba(0,0,0,0.4);
+  backdrop-filter: blur(6px) saturate(1.1);
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #fff;
+}
+
+/* Títulos dentro de la tarjeta */
+.login-card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* Formulario: inputs y labels */
+.login-card label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.35rem;
+  color: rgba(255,255,255,0.9);
+}
+.login-card input[type="email"],
+.login-card input[type="password"] {
+  width: 100%;
+  padding: 0.78rem 0.9rem;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 0.9rem;
+  font-size: 0.95rem;
+  outline: none;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.02);
+}
+.login-card input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* Opciones (remember / forgot) */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.9);
+}
+.options .remember input { margin-right: 0.4rem; transform: translateY(1px); }
+.options .forgot { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem; }
+.options .forgot:hover { text-decoration: underline; }
+
+/* Botón principal */
+.btn {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 0.9rem;
+  background: linear-gradient(90deg, #159aab, #17549b);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(255,77,120,0.16), 0 2px 6px rgba(0,0,0,0.4);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(255,77,120,0.18); }
+
+/* Registro */
+.register {
+  text-align: center;
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.9);
+}
+.register-link {
+  color: #fff;
+  background: linear-gradient(90deg, #7b9cff, #ffd36b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  text-decoration: none;
+}
+.register-link:hover { text-decoration: underline; }
+
+/* Botones sociales minimalistas */
+.socials { text-align: center; margin-top: 0.6rem; color: rgba(255,255,255,0.85); }
+.social-buttons { display:flex; gap: 0.6rem; justify-content:center; margin-top:0.4rem; }
+.social {
+  width: 38px; height: 38px; border-radius: 9px; border: none;
+  font-weight: 700; font-size: 1rem; cursor: pointer;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+}
+.social:hover { transform: translateY(-2px); }
+
+/* Pie de página pequeño */
+.attribution { margin-top: 1rem; text-align:center; color: rgba(255,255,255,0.65); font-size:0.8rem; }
+
+/* Responsive improvements */
+@media (max-width: 480px) {
+  .login-card { padding: 1.1rem; border-radius: 12px; }
+  .hero-header h1 { font-size: 1.6rem; }
+  .hero-header .subtitle { font-size: 0.92rem; }
+}

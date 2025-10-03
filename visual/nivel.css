@@ -1,0 +1,114 @@
+html,
+body {
+    overflow: hidden;
+    height: 100%;
+}
+
+#hero {
+    min-height: 100vh;
+    position: relative;
+}
+
+video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+
+}
+
+.capa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 0, 0);
+    opacity: 0.1;
+    mix-blend-mode: overlay;
+}
+
+.promo {
+    padding-top: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+:root {
+    --color-fondo: #a87fa1;
+    --color-fondo-opcion: #8f5c85;
+    --color-opcion: rgb(255, 255, 255);
+
+    --tamaño-pregunta: 70px;
+    --tamaño-opcion: 40px;
+    --color-opcion-hover: rgb(235, 128, 181);
+}
+
+body {
+    background-color: var(--color-fondo);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.pregunta {
+    color: rgb(211, 128, 207);
+    font-size: var(--tamaño-pregunta);
+    margin: 8px 8px 32px;
+}
+
+.opcion {
+    background-color: var(--color-fondo-opcion);
+    color: var(--color-opcion);
+    margin: 8px;
+    padding: 4px;
+    font-size: var(--tamaño-opcion);
+    border-radius: 5px;
+    cursor: pointer;
+
+    &:hover {
+        background-color: var(--color-opcion-hover);
+    }
+}
+
+  body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #b34fec;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #dd44d5;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }

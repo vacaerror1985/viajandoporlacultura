@@ -1,0 +1,29 @@
+ body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            height: 100vh;
+            background-image: url(../imagenes/jijijja.jpg);
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+      
+        h1 {
+            font-size: 70px;
+            margin-bottom: 20px;
+        }
+
+        .btn-jugar {
+            padding: 20px 40px;
+            font-size: 40px;
+            background-color: #b46eb4;
+            color: white;
+            border:whitesmoke;
+            border-radius: 10px;
+            cursor: pointer;
+        }
